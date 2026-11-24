@@ -28,6 +28,7 @@
         "nodeName": "kurento-module-chroma",
         "npmDescription": "JavaScript Client API for Kurento Media Server",
         "npmGit": "https://github.com/Kurento/kurento-module-chroma-js.git",
+        "npmRepository": "https://github.com/Kurento/kurento.git",
         "npmVersion": "https://github.com/Kurento/kurento-module-chroma-js.git"
       },
       "java": {

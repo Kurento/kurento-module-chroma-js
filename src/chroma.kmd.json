@@ -1,6 +1,6 @@
 {
   "name": "chroma",
-  "version": "7.4.0",
+  "version": "7.5.0-dev",
   "kurentoVersion": "^7.1.0",
   "imports": [
     {
@@ -29,12 +29,12 @@
         "npmDescription": "JavaScript Client API for Kurento Media Server",
         "npmGit": "https://github.com/Kurento/kurento-module-chroma-js.git",
         "npmRepository": "https://github.com/Kurento/kurento.git",
-        "npmVersion": "7.4.0"
+        "npmVersion": "https://github.com/Kurento/kurento-module-chroma-js.git"
       },
       "java": {
         "mavenGroupId": "org.kurento.module",
         "mavenArtifactId": "chroma",
-        "mavenVersion": "7.4.0",
+        "mavenVersion": "7.5.0-SNAPSHOT",
         "packageName": "org.kurento.module.chroma"
       }
     },
